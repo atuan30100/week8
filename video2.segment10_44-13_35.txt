@@ -1,0 +1,120 @@
+the idea is first you'll create a course
+the idea is first you'll create a course category then course and then lesson
+category then course and then lesson
+category then course and then lesson each course will have many lessons
+each course will have many lessons
+each course will have many lessons all right not only that actually from
+all right not only that actually from
+all right not only that actually from here you'd be able to separate your
+here you'd be able to separate your
+here you'd be able to separate your users so as you can see you can log in
+users so as you can see you can log in
+users so as you can see you can log in as admin so there's actually super admin
+as admin so there's actually super admin
+as admin so there's actually super admin and then if you want you can also create
+and then if you want you can also create
+and then if you want you can also create separate teachers account so this is
+separate teachers account so this is
+separate teachers account so this is from where you create teachers account
+from where you create teachers account
+from where you create teachers account and pretty much everything we do on this
+and pretty much everything we do on this
+and pretty much everything we do on this back end that would be for example if
+back end that would be for example if
+back end that would be for example if you want to create a new course type you
+you want to create a new course type you
+you want to create a new course type you have to click over here go ahead and
+have to click over here go ahead and
+have to click over here go ahead and create a new course and submit the
+create a new course and submit the
+create a new course and submit the button and after that you will create a
+button and after that you will create a
+button and after that you will create a so once you so if you want you can go
+so once you so if you want you can go
+so once you so if you want you can go ahead and create a new course category
+ahead and create a new course category
+ahead and create a new course category you have to click on this new button and
+you have to click on this new button and
+you have to click on this new button and submit the form and after that you have
+submit the form and after that you have
+submit the form and after that you have to go ahead and create a new course
+to go ahead and create a new course
+to go ahead and create a new course related to the category if you want just
+related to the category if you want just
+related to the category if you want just like this from here
+like this from here
+like this from here and well this phone submission is a bit
+and well this phone submission is a bit
+and well this phone submission is a bit complex and we have covered step by step
+complex and we have covered step by step
+complex and we have covered step by step everything over here and then
+everything over here and then
+everything over here and then you'd be not only able to do that you'd
+you'd be not only able to do that you'd
+you'd be not only able to do that you'd be able to create lessons and each of
+be able to create lessons and each of
+be able to create lessons and each of the lessons that you'd create over here
+the lessons that you'd create over here
+the lessons that you'd create over here actually you'd be able to upload the
+actually you'd be able to upload the
+actually you'd be able to upload the lesson name thumbnail and URL now of
+lesson name thumbnail and URL now of
+lesson name thumbnail and URL now of course the URL itself over here refers
+course the URL itself over here refers
+course the URL itself over here refers to a video so you'd be able to upload
+to a video so you'd be able to upload
+to a video so you'd be able to upload local videos and you'd be able to upload
+local videos and you'd be able to upload
+local videos and you'd be able to upload actually many of them at the same time
+actually many of them at the same time
+actually many of them at the same time so that means that one course will have
+so that means that one course will have
+so that means that one course will have many videos or lessons and then just go
+many videos or lessons and then just go
+many videos or lessons and then just go ahead and submit it
+ahead and submit it
+ahead and submit it so it's the same for creating teachers
+so it's the same for creating teachers
+so it's the same for creating teachers so if you want to create a new teacher
+so if you want to create a new teacher
+so if you want to create a new teacher all you have to do come over here and
+all you have to do come over here and
+all you have to do come over here and create a new role and that's it now
+create a new role and that's it now
+create a new role and that's it now let's go ahead and look at the teachers
+let's go ahead and look at the teachers
+let's go ahead and look at the teachers panel
+one of the teacher over here is the best
+one of the teacher over here is the best tag
+tag
+tag and we are going to log in as the best
+and we are going to log in as the best
+and we are going to log in as the best tech
+so this is very different from our super
+so this is very different from our super admin panel because as a teacher all in
+admin panel because as a teacher all in
+admin panel because as a teacher all in all you'd be able to do create a new
+all you'd be able to do create a new
+all you'd be able to do create a new course from here you can do that and
+course from here you can do that and
+course from here you can do that and after that you'd be able to create new
+after that you'd be able to create new
+after that you'd be able to create new course related information from here
+course related information from here
+course related information from here because if you created a course you need
+because if you created a course you need
+because if you created a course you need to upload the lesson now all this thing
+to upload the lesson now all this thing
+to upload the lesson now all this thing actually applies to the virtual products
+actually applies to the virtual products
+actually applies to the virtual products so if you want to show or sell virtual
+so if you want to show or sell virtual
+so if you want to show or sell virtual products or develop an app and backend
+products or develop an app and backend
+products or develop an app and backend that sells virtual products more like an
+that sells virtual products more like an
+that sells virtual products more like an e-commerce app then this is a perfect
+e-commerce app then this is a perfect
+e-commerce app then this is a perfect course for you so go ahead and check
+course for you so go ahead and check
+course for you so go ahead and check that out and if you have any questions
